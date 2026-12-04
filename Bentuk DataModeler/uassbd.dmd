@@ -1,0 +1,13 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="uassbd" id="837578F2-A590-5D81-3378-A94533280FEB" version="3.5">
+<createdBy>User</createdBy>
+<createdTime>2026-12-04 07:40:06 UTC</createdTime>
+<ownerDesignName>uassbd</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>837578F2-A590-5D81-3378-A94533280FEB</designId>
+<usedDesignStorageDescriptors>
+<designDescr class="oracle.dbtools.crest.model.design.Design$DesignStorageDesc" id="849FEFE0-3C8B-7293-520F-C6E686C69F95">
+<designStoragePath>D:\WF_Countries_DDL_DataModeler</designStoragePath>
+</designDescr>
+</usedDesignStorageDescriptors>
+</OSDM_Design>
